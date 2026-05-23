@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedyType Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="top-nav">
+            <div class="brand-logo" > Speedy Type Test</div>
+            <div class="mode-selection">
+                <button class="time-btn active" id="btn-15" onclick="setTimeLimit(15)">15</button> 
+                <button class="time-btn" id="btn-30" onclick="setTimeLimit(30)">30</button>
+                <button class="time-btn" id="btn-60" onclick="setTimeLimit(60)">60</button>
+            </div>
+        </div>
+
+        <div class="timer-box" id="timer-value">15</div>
+
+        <div class="word-box" id="word-display"></div>
+
+        <input type="text" id="typing-input" autofocus autocomplete="off" capitalize="none"> 
+
+        <div class="results-box" id="results" style="display: none;">
+            <h2>Test Completed!</h2>
+            <div class="metrics">
+                <p><strong>WPM:</strong> <span id="res-wpm">0</span></p>
+                <p><strong>CPM:</strong> <span id="res-cpm">0</span></p>
+                <p><strong>ACC:</strong> <span id="res-acc">0</span>%</p>
+            </div>
+            <div class="rank-box">
+                <p id="res-rank" class="rank-text">Analyzing...</p>
+            </div>
+            <button class="restart-btn" onclick="resetTest()"> Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

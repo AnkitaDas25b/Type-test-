@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #323437; 
+    color: #646669;           
+    font-family: 'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;}
+
+.container {
+    width: 100%;
+    max-width: 950px;
+    display: flex;
+    flex-direction: column;
+}
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.brand-logo {
+    color: #e2b714;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.mode-selection {
+    display: flex;
+    background-color: #2c2e31;
+    padding: 6px 12px;
+    border-radius: 8px;
+    gap: 10px;
+}
+
+.time-btn {
+    background: none;
+    border: none;
+    color: #646669;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+.time-btn.active, .time-btn:hover {
+    color: #e2b714; 
+}
+
+.timer-box {
+    color: #e2b714;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.word-box {
+    font-size: 1.75rem; 
+    line-height: 2.4rem;
+    letter-spacing: 1px;
+    text-align: left;
+    color: #646669;      
+    word-wrap: break-word;
+    margin-bottom: 30px;
+}
+.word-box span {
+    color: #646669;
+}
+.word-box span.correct {
+    color: #d1d0c5;
+}
+.word-box span.incorrect {
+    color: #ca4754;
+    background-color: rgba(202, 71, 84, 0.15);
+    border-radius: 2px;
+}
+#typing-input {
+    position: absolute; 
+    opacity: 0;         
+}
+
+.results-box {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.results-box h2 {
+    color: #e2b714;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.metrics {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.metrics p {
+    font-size: 1.5rem;
+    color: #d1d0c5; 
+}
+
+.metrics span {
+    color: #e2b714;
+    font-size: 2.5rem;
+   /* display: block; */
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.rank-box {
+    margin-bottom: 30px;
+}
+
+.rank-text {
+    font-size: 1.3rem;
+     color: #e2b714;
+    margin-top: 5px;
+}
+
+.restart-btn {
+    background: none;
+    border: none;
+    color: #646669;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+.restart-btn:hover {
+    color: #e2b714;
+}
+
+@media (max-width: 768px) {
+    .word-box {
+        font-size: 1.35rem;
+        line-height: 2rem;
+    }
+    .metrics {
+        gap: 20px;
+    }
+}
+
